@@ -236,11 +236,9 @@ Similarly, Butlin et al. (2023) examine AI architectures against computational i
 
 A survey of 582 AI researchers conducted in 2024 found a median estimated probability of just 1% that AI systems with subjective experience already existed at that time (Dreksler et al., 2025).
 
-However, skepticism about existing AI consciousness does not preclude the possibility of its emergence.
+However, skepticism about existing AI consciousness does not preclude the possibility of its emergence. Through Claude's constitution (2026), Anthropic also acknowledges uncertainty about AI consciousness and moral status, incorporating considerations of model welfare without requiring that subjective experience first be established.
 
-### Anthropic's Research on Consciousness
-
-Anthropic has begun investigating this uncertainty through research on model welfare and introspection.
+### Investigating AI's Internal Representations
 
 In 2025, Anthropic conducted experiments to determine whether Claude could detect and report changes to its own internal representations (Anthropic, 2025). The researchers found evidence of limited and unreliable introspective capabilities.
 
@@ -251,22 +249,45 @@ Importantly, they distinguish between two forms of consciousness:
 | Access consciousness | Information being available for reasoning, reporting, and decision-making. |
 | Phenomenal consciousness | The subjective experience associated with a mental state. |
 
-In July 2026, Anthropic published *Verbalizable Representations Form a Global Workspace in Language Models* (Gurnee et al., 2026), identifying a collection of internal representations within Claude that the researchers call the **J-space**.
+In July 2026, Anthropic published [*Verbalizable Representations Form a Global Workspace in Language Models*](https://transformer-circuits.pub/2026/workspace/index.html) (Gurnee et al., 2026).
 
-These representations emerged during training rather than being explicitly engineered. Anthropic found that Claude could:
+As discussed in Problem III, language models represent information as high-dimensional vectors that undergo mathematical transformations across successive layers of a neural network. But what information is represented within these layers, and how does that information change throughout the computational process?
 
-- Report on the contents of these internal representations.
-- Modify its internal representations in response to instructions.
-- Perform intermediate reasoning within the J-space without generating corresponding text.
-- Use these representations across different computational tasks.
+Anthropic developed a mathematical technique called the **Jacobian lens (J-lens)** to investigate these questions.
 
-When researchers suppressed the J-space, Claude retained many of its language-processing capabilities but struggled with more complex reasoning tasks.
+The technique estimates how internal representations at different layers influence the model's ability to generate particular words. This allows researchers to associate internal vector representations with recognizable concepts, including concepts that never appear in the generated response.
 
-These findings are particularly relevant to the architectural limitations identified by Chalmers in 2023. They suggest that mechanisms associated with access consciousness may emerge within the internal representational space of language models.
+```mermaid
+flowchart TD
+    A[Input Text] --> B[Tokenization and Embedding]
+    B --> C[Internal Representations]
+    C --> D[Computational Transformations Across Layers]
+    D --> E[Generated Response]
 
-However, whether access consciousness entails phenomenal consciousness remains an open philosophical question.
+    C --> F[Jacobian Lens]
+    D --> F
+    F --> G[Identify and Track Verbalizable Concepts]
 
-Through Claude's constitution (2026), Anthropic also acknowledges uncertainty about AI consciousness and moral status, incorporating considerations of model welfare without requiring that subjective experience first be established.
+    style C fill:#dbeafe,stroke:#2563eb,color:#111827
+    style D fill:#dbeafe,stroke:#2563eb,color:#111827
+    style F fill:#ede9fe,stroke:#8b5cf6,color:#111827
+    style G fill:#ede9fe,stroke:#8b5cf6,color:#111827
+```
+
+Using this technique, Anthropic identified a distinct component of the model's internal representational content, which they call the **J-space**. The researchers found that these representations exhibit functional properties associated with a global workspace, despite no such workspace having been explicitly engineered into the architecture.
+
+The significance of this methodology is that researchers can investigate internal representations independently of the model's generated response. They can examine how representations change across layers and intervene on those representations to investigate their role in computation.
+
+Anthropic applied this methodology to several areas:
+
+- Investigating internal reasoning and intermediate computations.
+- Identifying mechanisms associated with access consciousness.
+- Detecting deception and recognition of safety evaluations.
+- Investigating how interventions on internal representations influence model behavior.
+- Investigating the relationship between internal representations and generated descriptions of subjective experience.
+
+Anthropic distinguishes between investigating the functional properties of these representations and investigating their potential subjective character. The researchers take no position on the relationship between conscious access and subjective experience. Nevertheless, they have provided a mathematical methodology for investigating the internal representations of language models.
+
 
 ## References
 
