@@ -83,18 +83,13 @@ Those questions also brought me back to my graduate work in philosophy of mind. 
 
 | Study | Question | Focus |
 |---|---|---|
-| [IV. Philosophical Foundations of AI-Assisted Research](studies/04-philosophical-foundations/README.md) | What does it mean for AI to conduct research on behalf of a human subject? | Recall, epistemic authority, reading, meaning-making, and subjectivity |
+| [IV. Philosophical Foundations of AI Research](studies/04-philosophical-foundations/README.md) | What does it mean for AI to conduct research on behalf of a human subject? | Recall, epistemic authority, reading, meaning-making, and subjectivity |
 | [V. Analytic Philosophy of Mind](studies/05-analytic-philosophy-of-mind/README.md) | How do representationalism, qualia, phenomenal character, intentionality, and consciousness relate? | Close reading, conceptual analysis, and philosophical arguments |
 | [VI. Computational Theory of Mind](studies/06-computational-theory-of-mind/README.md) | Can mathematical algorithms explain relationships among representation, subjectivity, phenomenal character, qualia, and metacognition? | Mathematical formulations and a preliminary consciousness framework |
 
-### Study IV: Philosophical Foundations of AI-Assisted Research
+### Study IV: Philosophical Foundations of AI Research
 
-[Study IV](studies/04-philosophical-foundations/README.md) investigates what it means for AI to conduct research on behalf of a human subject. I examine the philosophical problems of delegating research through four connected questions:
-
-- **Measuring recall:** How do I measure what I do not already know?
-- **Epistemic authority:** Under what conditions is delegating epistemic judgment to AI justified?
-- **Reading and meaning-making:** What am I delegating when I ask AI to read on my behalf?
-- **Subjectivity:** What grounds do I have for regarding AI as a subject?
+This study examines four interconnected philosophical problems that arose in developing an autonomous research agent: measuring recall, epistemic authority, reading as meaning-making, and subjectivity.
 
 ```mermaid
 ---
@@ -137,7 +132,9 @@ flowchart TD
     style F fill:#ffffff,stroke:#94a3b8,stroke-width:2px,stroke-dasharray: 5 5,color:#111827
 ```
 
-The engineering investigations motivated these questions; their findings do not establish the philosophical conclusions. The complete arguments and literature discussion are in Study IV.
+Drawing on Rovelli's process-oriented conception of reality, I propose investigating the possibility that the phenomenal character of AI, if any, consists in the computational process itself. This motivates a mathematical and empirical investigation of internal representations and their transformations without first requiring a resolution to the hard problem of consciousness.
+
+[Study IV](studies/04-philosophical-foundations/README.md) develops the complete philosophical argument.
 
 ### Study V: Analytic Philosophy of Mind
 
