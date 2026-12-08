@@ -106,9 +106,9 @@ flowchart TD
 
     D["III. WHAT DOES IT MEAN TO READ?<br/>How much of reading depends on subjectivity?<br/><br/>The meaning-making subject"]
 
-    E["IV. SUBJECTIVITY<br/>What grounds do I have for regarding AI as a subject?"]
+    E["IV. SUBJECTIVITY<br/>What does it mean to reproduce the intellectual capacities<br/>of a subject without reproducing the subject itself?"]
 
-    F["Proposed research direction"]
+    F["CONCLUSION: INVESTIGATING AI AS A PROCESS<br/><br/>Carlo Rovelli — The Order of Time (2018)<br/>What if we conceive of AI as a process rather than a thing?"]
 
     A --> B
     A --> D
