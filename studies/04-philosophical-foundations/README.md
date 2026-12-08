@@ -1,6 +1,6 @@
-# hitl-research-agent
+# Philosophical Foundations of AI Research
 
-*What does it mean for AI to conduct research?*
+*What does it mean to reproduce the intellectual capacities of a subject?*
 
 ## Overview
 
@@ -66,7 +66,7 @@ flowchart TD
 
     D["III. WHAT DOES IT MEAN TO READ?<br/>How much of reading depends on subjectivity?<br/><br/>The meaning-making subject"]
 
-    E["IV. SUBJECTIVITY<br/>What grounds do I have for regarding AI as a subject?"]
+    E["IV. SUBJECTIVITY<br/>What does it mean to reproduce the intellectual capacities<br/>of a subject without reproducing the subject itself?"]
 
     F["Proposed research direction"]
 
