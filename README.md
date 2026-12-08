@@ -2,7 +2,7 @@
 
 **What does it mean for AI to conduct research?**
 
-A hub for human-in-the-loop research investigating the epistemic capabilities of AI, the nature of meaning-making, and the development of a mathematical theory of human consciousness.
+A hub for human-in-the-loop research investigating the epistemic capabilities of AI, the nature of meaning-making, and the development of a computational theory of mind.
 
 ## Overview
 
@@ -31,9 +31,10 @@ Those questions prompted a turn toward philosophical research and brought me bac
 | Study | Question | Focus |
 |---|---|---|
 | [IV. Philosophical Foundations of AI-Assisted Research](studies/04-philosophical-foundations/README.md) | What does it mean for AI to conduct research on behalf of a human subject? | Recall, epistemic authority, reading, meaning-making, and subjectivity |
-| [V. A Mathematical Theory of Consciousness](studies/05-theory-of-consciousness/README.md) | Can mathematical principles account for relationships among representation, subjectivity, phenomenal character, qualia, and metacognition? | Original philosophy of mind and a preliminary mathematical framework |
+| [V. Analytic Philosophy of Mind](studies/05-analytic-philosophy-of-mind/README.md) | How do representationalism, qualia, phenomenal character, intentionality, and consciousness relate? | Close reading, conceptual analysis, and philosophical arguments |
+| [VI. Computational Theory of Mind](studies/06-computational-theory-of-mind/README.md) | Can mathematical algorithms explain relationships among representation, subjectivity, phenomenal character, qualia, and metacognition? | Mathematical formulations and a preliminary consciousness framework |
 
-Philosophical Foundations examines what it means to delegate research to AI. A Mathematical Theory of Consciousness develops the direction I had intended to pursue as a dissertation. It also provides an opportunity to examine the problems of AI-assisted research through the collaborative development of original philosophical work.
+Philosophical Foundations examines what it means to delegate research to AI. Analytic Philosophy of Mind investigates the concepts and arguments themselves. Computational Theory of Mind develops their mathematical treatment, building on my master’s thesis work. Together, these studies provide an opportunity to examine AI-assisted research through the collaborative development of original philosophical work.
 
 The theory concerns human consciousness independently of questions about AI. Its equations remain a working hypothesis; the mathematical objects, domains, operators, and functions are still to be established. Its development is not directed toward establishing AI consciousness.
 

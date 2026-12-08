@@ -2,9 +2,9 @@
 
 ## Purpose
 
-This project combines philosophical research with an examination of how that research is conducted collaboratively with AI. [Study IV](../studies/04-philosophical-foundations/README.md) identifies problems concerning retrieval, epistemic authority, reading, meaning-making, and subjectivity. [Study V](../studies/05-theory-of-consciousness/README.md) provides an applied setting in which to investigate those problems.
+This project combines philosophical research with an examination of how that research is conducted collaboratively with AI. [Study IV](../studies/04-philosophical-foundations/README.md) identifies problems concerning retrieval, epistemic authority, reading, meaning-making, and subjectivity. [Study VI](../studies/06-computational-theory-of-mind/README.md) provides an applied setting in which to investigate those problems.
 
-The [studies](../README.md#studies) share this methodology. Studies I–III examine reading and evaluation, retrieval, and answer length; Studies IV and V develop the philosophical investigations.
+The [studies](../README.md#studies) share this methodology. Studies I–III examine reading and evaluation, retrieval, and answer length; Studies IV–VI develop the philosophical investigations, from AI-assisted research to analytic philosophy of mind and mathematical thesis work.
 
 The human researcher retains authority over the interpretation of her own arguments, philosophical commitments, and research objectives. AI-generated interpretations and proposed revisions must remain distinguishable from positions she has endorsed. Substantive changes to her philosophical positions require her approval.
 
@@ -39,7 +39,7 @@ Human review of an AI-generated interpretation does not change its provenance. R
 4. **Record human judgment.** Identify the positions and revisions the researcher endorses, along with unresolved disagreements. Do not infer endorsement from the presence of an AI-generated proposal in the repository.
 5. **Preserve the research process.** Record unsuccessful arguments, counterarguments, corrections, and revisions in the research journal. Link entries to the relevant paper, reading note, or theory draft so that the reasons for a change remain accessible.
 
-Original graduate papers belong in [Study V's original-research directory](../studies/05-theory-of-consciousness/original-research). Keep originals intact and develop reconstructions, annotations, and revisions in separate documents with links back to their sources.
+Original graduate papers belong in [Study VI](../studies/06-computational-theory-of-mind/README.md). Keep originals intact and develop reconstructions, annotations, and revisions in separate documents with links back to their sources.
 
 ## Research Journal
 
