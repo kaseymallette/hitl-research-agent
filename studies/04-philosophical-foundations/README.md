@@ -57,6 +57,12 @@ In attempting to develop an autonomous research agent, I encountered four interc
 
 
 ```mermaid
+---
+config:
+  flowchart:
+    nodeSpacing: 50
+    rankSpacing: 65
+---
 flowchart TD
     A["ENGINEERING OBJECTIVE<br/>Build an autonomous research agent"]
 

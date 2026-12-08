@@ -97,6 +97,12 @@ Those questions also brought me back to my graduate work in philosophy of mind. 
 - **Subjectivity:** What grounds do I have for regarding AI as a subject?
 
 ```mermaid
+---
+config:
+  flowchart:
+    nodeSpacing: 50
+    rankSpacing: 65
+---
 flowchart TD
     A["ENGINEERING OBJECTIVE<br/>Build an autonomous research agent"]
 
