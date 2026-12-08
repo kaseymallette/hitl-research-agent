@@ -42,3 +42,15 @@ The theory concerns human consciousness independently of questions about AI. Its
 AI may assist with retrieval, close reading, argument reconstruction, mathematical review, and candidate formulations. I retain authority over the interpretation of my own arguments, philosophical commitments, and research objectives.
 
 The [research methodology](methodology/research-methodology.md) distinguishes source claims, AI interpretations, human arguments, mathematical assumptions, hypotheses, derivations, findings, and unresolved questions. Each study has one README, with its sources, prompts, analyses, results, and other research files organized within the study folder.
+
+## Document Tools
+
+The Python tools extract PDF text and tables, retain crops of difficult content, and render individual pages. They run locally without model calls. OCR is off; scanned pages and figures can be inspected as images.
+
+```bash
+uv sync --locked
+uv run research-pdf prepare --pdf /path/to/article.pdf
+uv run research-pdf page --pdf /path/to/article.pdf --page 2
+```
+
+Output is written to `outputs/preparation/<pdf-name>/`. Use `--output-root` to choose another location. The reader is also available in Python as `hitl_research_agent.pdf`.
