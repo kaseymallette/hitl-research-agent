@@ -22,9 +22,23 @@ These studies examine reading and evaluation, retrieval, and the relationship be
 | [II. Retrieval for Research Questions](studies/02-retrieval-for-research-questions/README.md) | What changes when answers draw on source passages versus model-generated analyses? | Evidence retrieved across the water collection |
 | [III. Answer Length and Coverage](studies/03-answer-length-and-coverage/README.md) | How do answer-length instructions affect recall, precision, and verbosity? | Six length conditions on a reading-research article |
 
-### Principal Empirical Findings
+## The Philosophical Turn
 
-#### Study I: Accurate Analyses, Verbose Outputs, and Unstable Judgments
+Developing and evaluating the research agent raised questions that computational performance measures could not settle. Even an accurate answer left me asking what had been omitted, whose judgment determined relevance, and what I had delegated when the system read and interpreted a text on my behalf.
+
+Those questions also brought me back to my graduate work in philosophy of mind. The project now provides an environment for developing that original research collaboratively with AI while examining the implications of the collaboration.
+
+## Philosophical Research
+
+| Study | Question | Focus |
+|---|---|---|
+| [IV. Philosophical Foundations of AI Research](studies/04-philosophical-foundations/README.md) | What does it mean for AI to conduct research on behalf of a human subject? | Recall, epistemic authority, reading, meaning-making, and subjectivity |
+| [V. Analytic Philosophy of Mind](studies/05-analytic-philosophy-of-mind/README.md) | How do representationalism, qualia, phenomenal character, intentionality, and consciousness relate? | Close reading, conceptual analysis, and philosophical arguments |
+| [VI. Computational Theory of Mind](studies/06-computational-theory-of-mind/README.md) | Can mathematical algorithms explain relationships among representation, subjectivity, phenomenal character, qualia, and metacognition? | Mathematical formulations and a preliminary consciousness framework |
+
+## Results
+
+### Study I: Accurate Analyses, Verbose Outputs, and Unstable Judgments
 
 I collected ten articles on freshwater use in AI infrastructure and alternatives for cooling and water supply. Each article went through five stages: close reading, an independently generated claims reference, close-reading judgment, argument evaluation, and argument judgment. The collection produced fifty analysis and evaluation files.
 
@@ -38,7 +52,7 @@ The comparative evaluations exposed a further problem. In the Barnett final, swa
 
 See [Study I](studies/01-water-research-pilot/README.md) for the methods, score tables, and discussion, and the [evaluation key](studies/01-water-research-pilot/evaluation/EVALUATION_KEY.md) for the comparisons.
 
-#### Study II: Different Retrieval Collections Changed the Evidence Used
+### Study II: Different Retrieval Collections Changed the Evidence Used
 
 To make the long analyses usable, I compared retrieving original source passages with retrieving structured AI-generated close readings, claims references, and argument evaluations. Three water-research questions were answered through both approaches, using a shared 4,000-token retrieval budget and the same recorded model and reasoning effort.
 
@@ -50,7 +64,7 @@ The kind of evidence changed too. Structured retrieval could bring an argument e
 
 The records name the same answer-prompt path, but their saved prompt hashes differ, so the exact prompt version cannot be treated as constant. The experiment shows differences in evidence selection and use; it does not establish that either retrieval approach produced more accurate answers. [Study II](studies/02-retrieval-for-research-questions/README.md) contains the detailed counts, answer comparisons, and records.
 
-#### Study III: Length Instructions Changed Recall More Than Close Reading
+### Study III: Length Instructions Changed Recall More Than Close Reading
 
 I compared answering directly from an article with answering after a preliminary close reading, across six answer-length instructions. The source was Reinking, Hruby, and Risko's *Legislating Phonics: Settled Science or Political Polemics?* (2023). Each answer addressed the same three questions about the science of reading, teachers' knowledge, and students' positioning.
 
@@ -73,19 +87,7 @@ These results describe one article, using a model-generated reference and scorin
 
 The experiment made the tradeoff between coverage and usability visible. Removing the limit recovered much more evidence but created a substantial reading burden. The small contribution of prior close reading motivated reconsidering the architecture: independently generate a claims reference, answer directly from the article, and evaluate the answer. That simpler workflow remains a proposal arising from this experiment. [Study III](studies/03-answer-length-and-coverage/README.md) contains the full results, including quotation and word counts, and the workflow diagrams.
 
-## Philosophical Research
 
-### The Philosophical Turn
-
-Developing and evaluating the research agent raised questions that computational performance measures could not settle. Even an accurate answer left me asking what had been omitted, whose judgment determined relevance, and what I had delegated when the system read and interpreted a text on my behalf.
-
-Those questions also brought me back to my graduate work in philosophy of mind. The project now provides an environment for developing that original research collaboratively with AI while examining the implications of the collaboration.
-
-| Study | Question | Focus |
-|---|---|---|
-| [IV. Philosophical Foundations of AI Research](studies/04-philosophical-foundations/README.md) | What does it mean for AI to conduct research on behalf of a human subject? | Recall, epistemic authority, reading, meaning-making, and subjectivity |
-| [V. Analytic Philosophy of Mind](studies/05-analytic-philosophy-of-mind/README.md) | How do representationalism, qualia, phenomenal character, intentionality, and consciousness relate? | Close reading, conceptual analysis, and philosophical arguments |
-| [VI. Computational Theory of Mind](studies/06-computational-theory-of-mind/README.md) | Can mathematical algorithms explain relationships among representation, subjectivity, phenomenal character, qualia, and metacognition? | Mathematical formulations and a preliminary consciousness framework |
 
 ### Study IV: Philosophical Foundations of AI Research
 
@@ -135,6 +137,8 @@ flowchart TD
 Drawing on Rovelli's process-oriented conception of reality, I propose investigating the possibility that the phenomenal character of AI, if any, consists in the computational process itself. This motivates a mathematical and empirical investigation of internal representations and their transformations without first requiring a resolution to the hard problem of consciousness.
 
 [Study IV](studies/04-philosophical-foundations/README.md) develops the complete philosophical argument.
+
+## In Development
 
 ### Study V: Analytic Philosophy of Mind
 
@@ -209,16 +213,6 @@ In collaboration with my mother, a professor of reading and literacy, I develope
 That collaboration helped motivate my investigation of reading as meaning-making: how does representing relationships between texts compare with a subject's engagement with a text? Study IV develops that question. The literacy collaboration and my independent philosophical research have distinct research objectives.
 
 The relationships among these repositories are intellectual and methodological. They are separate research projects, not components of one implemented software system.
-
-## Research Status
-
-| Work | Status |
-|---|---|
-| Experiments conducted: Studies I–III | Article analyses, model judgments, retrieval comparisons, and answer-length experiments have outputs and results. Their evaluation limits are described above. |
-| Philosophical work written: Study IV | The philosophical investigation and literature discussion are written and remain open to further development. |
-| Current investigation: Study V | Five research areas and ten initial SEP readings are mapped out; substantive reading notes and comparative arguments are still to be developed. |
-| Current investigation: Study VI | A preliminary mathematical framework is documented. Its objects, functions, domains, and operators remain to be established. |
-| Proposed future research | Primary-literature investigation, mathematical review and derivations, evaluation of candidate formulations, and possible later computational experiments. The simpler direct-answer workflow from Study III is also proposed. |
 
 ## Document Tools
 
