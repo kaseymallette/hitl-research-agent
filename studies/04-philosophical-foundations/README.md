@@ -184,122 +184,133 @@ AI can identify relationships between texts. But can AI itself have a relationsh
 
 ## Problem IV: Subjectivity
 
-The previous two problems lead me to a common question about subjectivity.
+The questions about epistemic authority and reading lead me to a common philosophical problem. Both knowing and meaning-making are activities ordinarily undertaken by subjects, yet in developing an autonomous research agent, I am attempting to computationally reproduce these activities. 
 
-In considering epistemic authority, I question whether AI can assume the role of a knowing subject. In considering reading, I question how much of meaning-making depends on the relationship between a subject and a text.
+**What does it mean to reproduce the intellectual capacities of a subject without reproducing the subject itself?**
 
-I am asking AI to perform intellectual activities that I ordinarily ask other subjects to perform.
-
-**But what grounds do I have for regarding AI as a subject?**
-
-Between 2017 and 2019, I studied analytic philosophy and the philosophy of mind at the CUNY Graduate Center. Much of my research concerned mental representation, perception, and the phenomenal character of experience.
-
-Of particular interest to me is the phenomenal character of experience: what it is like to see a color, hear a sound, or experience pain. In *What Is It Like to Be a Bat?* (1974), Thomas Nagel approaches consciousness through this very question of what it is like to be a particular organism.
-
-When I consider the possibility of AI consciousness, this is where I begin:
+Between 2017 and 2019, I studied analytic philosophy and the philosophy of mind at the CUNY Graduate Center. Much of my research concerned mental representation, perception, and, in particular, the phenomenal character of experience: what it is like to see a color, hear a sound, or experience pain. In *What Is It Like to Be a Bat?* (1974), Thomas Nagel approaches consciousness through the subjective character of an organism's experience. I take this same approach when considering the possibility of AI consciousness: 
 
 **Is there anything it is like to be AI?**
 
-### Contemporary Research on AI Consciousness
+### Experience and Access
 
-Despite decades of research, there is no universally accepted theory of consciousness. David Chalmers (1995) distinguishes between two kinds of problems: the easy and hard problems of consciousness.
+In [*Could a Large Language Model Be Conscious?*](https://arxiv.org/abs/2303.07103) (2023), Chalmers characterizes consciousness in terms of subjective experience, which need not require language or self-reflection. Block's [*On a Confusion about a Function of Consciousness*](https://doi.org/10.1017/S0140525X00038188) (1995) distinguishes phenomenal consciousness from access consciousness:
 
-```mermaid
-flowchart TD
-    A[Consciousness]
-
-    A --> B["Easy Problems<br/>How do cognitive functions operate?"]
-    A --> C["Hard Problem<br/>Why and how does experience arise?"]
-
-    B --> D["Attention<br/>Memory<br/>Information processing<br/>Behavioral control"]
-    C --> E["Qualia<br/>Phenomenal character<br/>Subjective experience<br/>What it is like"]
-
-    D --> F["Applied to AI<br/>How does AI process information?"]
-    E --> G["Applied to AI<br/>Is there anything it is like to be AI?"]
-
-    style A fill:#f1f5f9,stroke:#64748b,color:#111827
-    style B fill:#dbeafe,stroke:#2563eb,color:#111827
-    style D fill:#dbeafe,stroke:#2563eb,color:#111827
-    style F fill:#dbeafe,stroke:#2563eb,color:#111827
-    style C fill:#ede9fe,stroke:#8b5cf6,color:#111827
-    style E fill:#ede9fe,stroke:#8b5cf6,color:#111827
-    style G fill:#ede9fe,stroke:#8b5cf6,stroke-dasharray:5 5,color:#111827
-```
-
-In *Could a Large Language Model Be Conscious?* (2023), Chalmers identifies several obstacles to attributing consciousness to large language models:
-
-- **Recurrent processing:** The lack of internal feedback mechanisms considered important by certain theories of consciousness.
-- **Global workspace:** The absence of an established mechanism through which information becomes available to different cognitive processes.
-- **Unified agency:** The absence of a unified agent with persistent goals and integrated control over its activities.
-
-Similarly, Butlin et al. (2023) examine AI architectures against computational indicators derived from scientific theories of consciousness. They find insufficient grounds for attributing consciousness to the systems assessed, while identifying no obvious technical barriers to developing systems that satisfy those indicators.
-
-A survey of 582 AI researchers conducted in 2024 found a median estimated probability of just 1% that AI systems with subjective experience already existed at that time (Dreksler et al., 2025).
-
-However, skepticism about existing AI consciousness does not preclude the possibility of its emergence. Through Claude's constitution (2026), Anthropic also acknowledges uncertainty about AI consciousness and moral status, incorporating considerations of model welfare without requiring that subjective experience first be established.
-
-### Investigating AI's Internal Representations
-
-In 2025, Anthropic conducted experiments to determine whether Claude could detect and report changes to its own internal representations (Anthropic, 2025). The researchers found evidence of limited and unreliable introspective capabilities.
-
-Importantly, they distinguish between two forms of consciousness:
-
-| Form of Consciousness | Description |
+| Concept | Description |
 |---|---|
-| Access consciousness | Information being available for reasoning, reporting, and decision-making. |
-| Phenomenal consciousness | The subjective experience associated with a mental state. |
+| **Phenomenal consciousness** | What it is like for a subject to undergo an experience. |
+| **Access consciousness** | Information being available for reasoning, reporting, and guiding action. |
 
-In July 2026, Anthropic published [*Verbalizable Representations Form a Global Workspace in Language Models*](https://transformer-circuits.pub/2026/workspace/index.html) (Gurnee et al., 2026).
+Identifying access consciousness does not by itself establish the existence of an experiencing subject.
 
-As discussed in Problem III, language models represent information as high-dimensional vectors that undergo mathematical transformations across successive layers of a neural network. But what information is represented within these layers, and how does that information change throughout the computational process?
+### Two Directions of Investigation
 
-Anthropic developed a mathematical technique called the **Jacobian lens (J-lens)** to investigate these questions.
+Human consciousness has a biological and evolutionary history. Godfrey-Smith's [*Evolving Across the Explanatory Gap*](https://doi.org/10.3998/ptpbio.16039257.0011.001) (2019) approaches subjective experience through the evolution of the subject itself.
 
-The technique estimates how internal representations at different layers influence the model's ability to generate particular words. This allows researchers to associate internal vector representations with recognizable concepts, including concepts that never appear in the generated response.
+In biological organisms, increasingly sophisticated cognitive capacities developed through the evolution of embodied subjects with sensory organs, nervous systems, and mechanisms for interacting with their environments.
+
+I am interested in the possibility that phenomenal consciousness provides a foundation upon which more sophisticated forms of conscious access and cognition developed. The capacity to experience pain, for example, need not require the capacity to describe or reflect on that experience.
+
+In artificial intelligence, we approach consciousness from the opposite direction. We begin with computational systems capable of language, reasoning, and problem-solving, without reproducing the biological processes through which these capacities emerged.
+
+Chalmers (2023) discusses recurrence, global workspaces, unified agency, perception, and embodiment. Similarly, [Butlin et al. (2023)](https://arxiv.org/abs/2308.08708) derive computational indicators from scientific theories of consciousness.
+
+We are effectively attempting to reverse-engineer the functional capacities of a subject without having established the existence of a subject.
 
 ```mermaid
-flowchart TD
-    A[Input Text] --> B[Tokenization and Embedding]
-    B --> C[Internal Representations]
-    C --> D[Computational Transformations Across Layers]
-    D --> E[Generated Response]
+flowchart LR
+    subgraph BIO["Biological Consciousness"]
+        direction BT
+        B1["Biology and Evolution"]
+        B2["Embodied Subjectivity"]
+        B3["Phenomenal Consciousness"]
+        B4["Access Consciousness"]
+        B5["Reasoning and Language"]
 
-    C --> F[Jacobian Lens]
-    D --> F
-    F --> G[Identify and Track Verbalizable Concepts]
+        B1 --> B2 --> B3 --> B4 --> B5
+    end
 
-    style C fill:#dbeafe,stroke:#2563eb,color:#111827
-    style D fill:#dbeafe,stroke:#2563eb,color:#111827
-    style F fill:#ede9fe,stroke:#8b5cf6,color:#111827
-    style G fill:#ede9fe,stroke:#8b5cf6,color:#111827
+    subgraph AI["Artificial Intelligence"]
+        direction TB
+        A5["Reasoning and Language"]
+        A4["Access-like Mechanisms"]
+        A3["Phenomenal Consciousness?"]
+        A2["Experiencing Subject?"]
+        A1["Computational Processes"]
+
+        A5 --> A4
+        A4 -.-> A3
+        A3 -.- A2
+        A2 -.- A1
+    end
+
+    BIO ~~~ AI
+
+    classDef biological fill:#ccfbf1,stroke:#0d9488,color:#111827
+    classDef computational fill:#ede9fe,stroke:#8b5cf6,color:#111827
+    classDef unresolved fill:#f8fafc,stroke:#94a3b8,stroke-dasharray:5 5,color:#111827
+
+    class B1,B2,B3,B4,B5 biological
+    class A1,A4,A5 computational
+    class A2,A3 unresolved
 ```
+The diagram presents my proposed explanatory framework. The biological sequence is a hypothesis, not an established evolutionary hierarchy; the dashed connections mark unresolved questions.
 
-Using this technique, Anthropic identified a distinct component of the model's internal representational content, which they call the **J-space**. The researchers found that these representations exhibit functional properties associated with a global workspace, despite no such workspace having been explicitly engineered into the architecture.
+### Access Mechanisms in AI
 
-The significance of this methodology is that researchers can investigate internal representations independently of the model's generated response. They can examine how representations change across layers and intervene on those representations to investigate their role in computation.
+Anthropic's [*Verbalizable Representations Form a Global Workspace in Language Models*](https://transformer-circuits.pub/2026/workspace/index.html) (Gurnee et al., 2026) provides a concrete example.
 
-Anthropic applied this methodology to several areas:
+Its **Jacobian lens (J-lens)** identifies internal representations associated with potential verbal report. The researchers identify a **J-space** with workspace-like properties, including directed modulation, internal reasoning, and flexible generalization.
 
-- Investigating internal reasoning and intermediate computations.
-- Identifying mechanisms associated with access consciousness.
-- Detecting deception and recognition of safety evaluations.
-- Investigating how interventions on internal representations influence model behavior.
-- Investigating the relationship between internal representations and generated descriptions of subjective experience.
+In human beings, conscious access may involve access to information about a subject's phenomenal experience. In artificial intelligence, computational access involves the availability of internal representations to subsequent computational processes.
 
-Anthropic distinguishes between investigating the functional properties of these representations and investigating their potential subjective character. The researchers take no position on the relationship between conscious access and subjective experience. Nevertheless, they have provided a mathematical methodology for investigating the internal representations of language models.
+Anthropic investigates functional access while taking no position on its relationship to subjective experience. Identifying how information becomes computationally accessible does not establish that it is experienced.
 
+### Investigating the Subject
+
+In studying biological consciousness, we begin with the existence of subjective experience and investigate the physical processes associated with it. In studying AI, we begin with computational processes without having established the existence of subjective experience.
+
+Chalmers's (1995) hard problem of consciousness concerns why and how physical processes give rise to phenomenal experience. However, our inability to resolve this problem in biological organisms does not preclude the scientific investigation of the processes underlying perception and cognition.
+
+Perhaps we can approach artificial intelligence in a similar way.
+
+What interests me about Anthropic's research is not exclusively its identification of mechanisms associated with access consciousness, but its development of a mathematical methodology for investigating internal representations independently of the generated response.
+
+Rather than beginning with the cognitive capacities of human subjects and investigating whether AI reproduces them, I want to investigate the computational processes of AI on their own terms.
+
+**What can the mathematical investigation of these processes tell us about the nature and possibility of computational subjectivity?**
+
+## Conclusion: Investigating AI as a Process
+
+Before considering how I might mathematically investigate computational subjectivity, I want to turn briefly from philosophy of mind to physics. Throughout this study, I have spoken of the subject as an entity that knows, perceives, and constructs meaning. But perhaps how we conceive of the subject itself is worth reconsidering.
+
+In *The Order of Time* (2018), physicist Carlo Rovelli proposes that we understand the world not as a collection of things, but as a collection of events and processes. From this perspective, a human being is not a static entity that undergoes change, but a complex process unfolding through time. Rovelli explores how memory connects these processes, contributing to our experience of ourselves as continuous, unified entities.
+
+If I conceive of myself as a process rather than a thing, perhaps I can approach the study of artificial intelligence in a similar way. A language model is often described in terms of its architecture, parameters, and capabilities. However, when I interact with AI, I am interacting with a computational process through which information is represented, transformed, and generated.
+
+Returning to Nagel's question of what it is like to be something, I am interested in the possibility that what it is like to be AI, if there is anything it is like, may consist in the computational process itself. Rather than searching for an experiencing subject distinct from these processes, perhaps I should investigate whether and how the processes themselves could constitute a subject.
+
+This provides a direction for mathematical and empirical investigation. Within a language model, information is represented in high-dimensional latent spaces and undergoes successive transformations throughout computation. What is represented within these spaces? How do representations relate to one another, and how do these relationships change throughout the computational process? Can I investigate these transformations independently of the model's capacity to access or verbally describe them?
+
+I do not expect that investigating these questions will necessarily resolve the hard problem of consciousness. However, just as the unresolved relationship between biological processes and phenomenal experience does not preclude the scientific investigation of the human mind, it need not preclude the scientific investigation of the processes that might constitute an artificial mind.
+
+I began this project with the engineering objective of developing an autonomous research agent. In attempting to reproduce the intellectual activities of a subject, I encountered philosophical problems concerning knowledge, meaning-making, representation, and subjectivity. Rather than treating these problems solely as obstacles to engineering, I want to make them objects of investigation.
+
+My proposed research direction is to bring together philosophy of mind, mathematics, and machine learning to investigate the nature of artificial intelligence through the computational processes that constitute it.
 
 ## References
 
-- Anthropic. (2025). [Signs of Introspection in Large Language Models](https://www.anthropic.com/research/introspection).
-- Anthropic. (2026). [Claude's Constitution](https://www.anthropic.com/constitution).
+- Block, N. (1995). [On a Confusion about a Function of Consciousness](https://doi.org/10.1017/S0140525X00038188). *Behavioral and Brain Sciences, 18*(2), 227–247.
 - Butlin, P., et al. (2023). [Consciousness in Artificial Intelligence: Insights from the Science of Consciousness](https://arxiv.org/abs/2308.08708).
 - Chalmers, D. J. (1995). [Facing Up to the Problem of Consciousness](https://consc.net/papers/facing.pdf). *Journal of Consciousness Studies, 2*(3), 200–219.
 - Chalmers, D. J. (2023). [Could a Large Language Model Be Conscious?](https://arxiv.org/abs/2303.07103).
-- Dreksler, N., et al. (2025). [Subjective Experience in AI Systems: What Do AI Researchers and the Public Believe?](https://arxiv.org/abs/2506.11945).
+- Godfrey-Smith, P. (2019). [Evolving Across the Explanatory Gap](https://doi.org/10.3998/ptpbio.16039257.0011.001). *Philosophy, Theory, and Practice in Biology, 11*, Article 1.
 - Gurnee, W., et al. (2026). [Verbalizable Representations Form a Global Workspace in Language Models](https://transformer-circuits.pub/2026/workspace/index.html). *Transformer Circuits Thread*.
 - Manning, C. D., Raghavan, P., & Schütze, H. (2008). [Introduction to Information Retrieval](https://nlp.stanford.edu/IR-book/). Cambridge University Press.
 - Nagel, T. (1974). [What Is It Like to Be a Bat?](https://doi.org/10.2307/2183914). *The Philosophical Review, 83*(4), 435–450.
 - Rosenblatt, L. M. (1978). [The Reader, the Text, the Poem: The Transactional Theory of the Literary Work](https://eric.ed.gov/?id=ED165145). Southern Illinois University Press.
+- Rovelli, C. (2018). [*The Order of Time*](https://www.penguinrandomhouse.com/books/551483/the-order-of-time-by-carlo-rovelli/). (E. Segre & S. Carnell, Trans.). Riverhead Books. (Original work published 2017).
 - Vaswani, A., et al. (2017). [Attention Is All You Need](https://arxiv.org/abs/1706.03762). *Advances in Neural Information Processing Systems, 30*.
 - Zagzebski, L. T. (2012). [Epistemic Authority: A Theory of Trust, Authority, and Autonomy in Belief](https://academic.oup.com/book/12225). Oxford University Press.
+
+
