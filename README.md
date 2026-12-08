@@ -2,6 +2,8 @@
 
 **What does it mean for AI to conduct research?**
 
+A hub for human-in-the-loop research investigating the epistemic capabilities of AI, the nature of meaning-making, and the development of a mathematical theory of human consciousness.
+
 ## Overview
 
 I began this project with an engineering objective: build an autonomous research agent that could independently investigate a research question. Developing it raised problems concerning recall, epistemic authority, reading and meaning-making, and subjectivity.
