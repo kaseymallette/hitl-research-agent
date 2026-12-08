@@ -1,10 +1,12 @@
-# Study V: A Mathematical Theory of Consciousness
+# Study VI: Computational Theory of Mind
 
 ## Research Question
 
 **Can mathematical principles provide a rigorous account of the relationships between mental representation, subjectivity, phenomenal character, qualia, and metacognition?**
 
-This study revisits my graduate research in philosophy of mind and develops the research direction I had originally intended to pursue as a dissertation. The primary objective is to develop a philosophical and mathematical theory of human consciousness independently of questions about artificial intelligence.
+This study develops a computational theory of mind, building on my master's thesis work on mathematical algorithms for explaining philosophy of mind. It investigates mathematical formulations of the relationships between mental representation, subjectivity, phenomenal character, qualia, and metacognition, independently of questions about artificial intelligence.
+
+[Study V](../05-analytic-philosophy-of-mind/README.md) investigates the philosophical concepts and arguments. This study develops and evaluates their proposed mathematical treatment.
 
 ## Research Activities
 
@@ -46,18 +48,6 @@ Open questions include:
 - What would the proposed derivative structure mean, and what operator, if any, would justify it?
 - What definitions and assumptions would be required to formulate and evaluate f, h, and g?
 - What philosophical arguments would support or challenge the distinctions and relationships expressed by this framework?
-
-## Research Organization
-
-| Directory | Intended contents |
-|---|---|
-| [original-research/](original-research) | Original graduate papers, preserved separately from later revisions |
-| [literature/](literature) | Close readings, source-grounded reconstructions, and comparative analyses |
-| [mathematical-foundations/](mathematical-foundations) | Mathematical study, definitions, assumptions, and corrections to earlier work |
-| [theory-development/](theory-development) | Original arguments and candidate formulations, derivations, and proofs with their status recorded |
-| [research-journal/](research-journal) | Research decisions, disagreements, unsuccessful arguments, corrections, and revisions |
-
-These directories are currently placeholders. Graduate papers, reading notes, mathematical reviews, and research findings have not yet been added.
 
 ## Relationship to Study IV
 
